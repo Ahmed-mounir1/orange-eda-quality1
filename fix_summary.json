@@ -1,0 +1,53 @@
+{
+  "total_images": 13053,
+  "method": "greedy pair-aware stratified split (70/15/15 per class), seed 42. Naive transitive grouping rejected: 2 giant chained components of 460 and 403 images spanning 4 classes.",
+  "fixed_split_sizes": {
+    "train": 9137,
+    "val": 1958,
+    "test": 1958
+  },
+  "split_chi2_p": 1.0,
+  "cross_split_near_duplicate_pairs": 87,
+  "cross_split_pairs_percent": 2.0,
+  "test_images_with_train_twin": 24,
+  "test_images_with_train_twin_percent": 1.2,
+  "val_images_with_train_twin": 25,
+  "val_images_with_train_twin_percent": 1.3,
+  "original_baseline_accuracy": 0.9857,
+  "original_baseline_macro_f1": 0.9855,
+  "original_test_twin_percent": 24.9,
+  "original_val_twin_percent": 25.8,
+  "fixed_baseline_full15_accuracy": 0.9837,
+  "fixed_baseline_full15_macro_f1": 0.9841,
+  "fixed_baseline_reduced_accuracy": 0.977,
+  "fixed_baseline_reduced_macro_f1": 0.9779,
+  "dropped_redundant_features": [
+    "mean_v",
+    "mean_g",
+    "background_ratio",
+    "mean_b",
+    "dark_ratio",
+    "edge_density",
+    "brightness"
+  ],
+  "reduced_features": [
+    "mean_r",
+    "mean_h",
+    "mean_s",
+    "contrast",
+    "sharpness",
+    "orange_ratio",
+    "green_ratio",
+    "brown_ratio"
+  ],
+  "colour_rule_thresholds": {
+    "dark_ratio": 0.011124840561224468,
+    "brown_ratio": 0.19164142219387748
+  },
+  "colour_rule_flagged_percent_fixed": {
+    "blackspotted_orange": 84.5,
+    "cankered_orange": 63.7,
+    "rotten_orange": 35.0,
+    "fresh_orange": 9.4
+  }
+}
